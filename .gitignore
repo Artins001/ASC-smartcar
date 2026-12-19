@@ -1,0 +1,29 @@
+# Keil build outputs
+Software/objects/
+Software/listings/
+
+# Keil generated files
+*.obj
+*.lst
+*.m51
+*.hex
+*.lnp
+*.abs
+*.crf
+*.plg
+*.build_log.htm
+
+# Keil user settings
+*.uvopt
+*.uvoptx
+*.uvgui.*
+*.uvguix.*
+
+# Backup files
+*.bak
+*.tmp
+*~
+
+# Windows
+Thumbs.db
+Desktop.ini
