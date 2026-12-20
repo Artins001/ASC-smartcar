@@ -1,4 +1,5 @@
 #include <REGX52.H>
+#include "pin.h"
 
 void main()
 {
