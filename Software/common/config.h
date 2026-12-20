@@ -4,11 +4,14 @@
 /*========== 系统配置 ==========*/
 
 #define FOSC 11059200UL    // 晶振频率，暂定11.0592MHz
+#define TIMER_DIV 12UL
 
 /*========== PWM配置 ==========*/
 
 #define PWM_MAX 100        // 最大占空比
 #define PWM_MIN 0          // 最小占空比
+#define PWM_STEPS 50
+#define PWM_IRQ_HZ 5000UL
 
 /*========== 电机配置 ==========*/
 

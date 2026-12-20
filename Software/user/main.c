@@ -1,14 +1,18 @@
 #include <REGX52.H>
 #include "pin.h"
 #include "config.h"
+#include "timer.h"
 
-void main()
+void main(void)
 {
-	P1 = 0x80;//init 电机控制引脚
-	
-	while(1)
-	{
-		
-		
-	}
+    P1 = 0x80;
+
+    Timer2_Init();
+
+    EA = 1;  // 开启总中断
+
+    while (1)
+    {
+
+    }
 }

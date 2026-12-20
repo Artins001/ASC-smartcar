@@ -1,4 +1,4 @@
-BL51 BANKED LINKER/LOCATER V6.22.4.0                                                    12/20/2026  00:35:02  PAGE 1
+BL51 BANKED LINKER/LOCATER V6.22.4.0                                                    12/20/2026  22:54:39  PAGE 1
 
 
 BL51 BANKED LINKER/LOCATER V6.22.4.0, INVOKED BY:
@@ -49,19 +49,21 @@ SYMBOL TABLE OF MODULE:  .\Objects\Smartcar (MAIN)
   -------         MODULE        MAIN
   C:0000H         SYMBOL        _ICE_DUMMY_
   D:0090H         PUBLIC        P1
+  D:00A0H         PUBLIC        P2
+  D:00B0H         PUBLIC        P3
   C:000FH         PUBLIC        main
   -------         PROC          MAIN
-  C:000FH         LINE#         3
-  C:000FH         LINE#         4
   C:000FH         LINE#         5
-  C:0012H         LINE#         7
-  C:0012H         LINE#         8
-  C:0012H         LINE#         11
+  C:000FH         LINE#         6
+  C:000FH         LINE#         7
+  C:0012H         LINE#         9
+  C:0012H         LINE#         10
+  C:0012H         LINE#         13
+BL51 BANKED LINKER/LOCATER V6.22.4.0                                                  12/20/2026  22:54:39  PAGE 2
+
+
   -------         ENDPROC       MAIN
   -------         ENDMOD        MAIN
-BL51 BANKED LINKER/LOCATER V6.22.4.0                                                  12/20/2026  00:35:02  PAGE 2
-
-
 
 Program Size: data=9.0 xdata=0 code=20
 LINK/LOCATE RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)

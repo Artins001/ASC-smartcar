@@ -385,6 +385,28 @@
         </Group>
         <Group>
           <GroupName>driver</GroupName>
+          <Files>
+            <File>
+              <FileName>timer.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\driver\timer.c</FilePath>
+            </File>
+            <File>
+              <FileName>timer.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\driver\timer.h</FilePath>
+            </File>
+            <File>
+              <FileName>pwm.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\driver\pwm.c</FilePath>
+            </File>
+            <File>
+              <FileName>pwm.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\driver\pwm.h</FilePath>
+            </File>
+          </Files>
         </Group>
         <Group>
           <GroupName>algorithm</GroupName>
@@ -394,6 +416,18 @@
         </Group>
         <Group>
           <GroupName>common</GroupName>
+          <Files>
+            <File>
+              <FileName>pin.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\common\pin.h</FilePath>
+            </File>
+            <File>
+              <FileName>config.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\common\config.h</FilePath>
+            </File>
+          </Files>
         </Group>
       </Groups>
     </Target>
